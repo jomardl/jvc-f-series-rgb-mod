@@ -125,7 +125,7 @@ Both of my F-series sets are now fully serviced and running well. These are the 
 | Zigzag distortion after 10 to 15 minutes, high-pitched buzz | Anode cap not seated firmly: light arcing | Clean and reseat the cap; silicone dielectric grease on the rubber rim only |
 | Comb pattern on cold start | Broken CN00V (velocity modulation coil) header pads, cracked main board joints | Jumper wires on the pads, reflow |
 | Black band on the left, H-CENT not responding | **D501** (9.1V zener) leaking, weakening the flyback pulse into IC201 pin 6 | Replace D501 (BZX55C9V1) |
-| Intermittent no-start: worked cold, failed to restart when warm; IC921 pin 4 crept up to the over-voltage trip as the board warmed | Several causes stacked up: D501's untrimmed legs touching tracks under the board, cold joints, and parts in the start-up circuit around IC921 | Trim the D501 legs; replace IC921 (STR-F6656), Q922, C924, C932, the 18V zener D925 and the other diodes and resistors around pin 4; resolder every joint in the area |
+| Intermittent no-start: worked cold, failed to restart when warm; IC921 pin 4 crept up to the over-voltage trip as the board warmed | Several causes stacked up: parts in the start-up circuit around IC921 
 
 ## How the power supply starts (IC921, STR-F6656)
 
