@@ -161,13 +161,10 @@ Both of my F-series sets are now fully serviced and running well. These are the 
 
 ## Lessons
 
-- **Trim component leads after soldering.** D501's untrimmed legs caused weeks of intermittent faults.
-- **Don't solder with a cracked or worn tip.** It makes cold joints that look fine. Use 63/37 leaded solder, remove the old solder, add flux, and check that joints are shiny and concave.
 - **The board labels and the schematic scans don't always agree.** On my board the 18V zener on Q922's base is D925 (the large D926 is the snubber diode), the component-side labels for R921 and R923 are swapped, and R923 is printed **0.82Ω** although the schematic scan reads "82". Go by the part and the solder side.
 - **Use the right ground.** The power supply parts (IC921, C909, C924, R902) are on the **live side**: measure against IC921 pin 5 or C924's negative leg. Everything else uses the isolated ground (C503 or C508 negative leg, or the tuner can).
-- **Discharge C909 (330µF 400V) through a resistor** before touching the live side. Never short it directly.
-- **First power-up after a repair: use a series bulb** (a 100W 230V halogen in the live wire).
-- **Clip meter leads on with the set unplugged.** Never probe between IC pins with power on.
+- **Discharge C909 (330µF 400V) through a resistor** before touching the live side. Never short it directly. Trust me!
+- **First power-up after a repair: use a series bulb** (a 100W 230V halogen in the live wire). [ I was too lazy, but you definitely should :) ]
 
 ## Safety
 
