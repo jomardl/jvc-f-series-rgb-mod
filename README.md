@@ -142,9 +142,9 @@ Both of my F-series sets are now fully serviced and running well. These are the 
 - If pin 4 rises above about **22.5V**, the chip shuts down and **latches off** until mains is removed, holding pin 4 at about 8 to 9V. Pin 4 creeping up while the set warms is the signature of a fault in the Q922 / D925 / C932 group.
 - A useful test: clip a meter on C924 (against C924's negative leg, **not** the isolated ground) before switching on, and watch where pin 4 settles.
 
-## Parts replaced in the power supply (Mantech, South Africa)
+## Parts replaced in the power supply
 
-| Ref | Part | Mantech code |
+| Ref | Part | Mantech (local supplier South Africa) code |
 |---|---|---|
 | IC921 | STR-F6656 | 340M0308 |
 | Q922 | 2SC1815 (pins E-C-B from the flat face) | ME100713 |
