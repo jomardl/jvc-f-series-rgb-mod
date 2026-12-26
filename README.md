@@ -89,7 +89,7 @@ I use **composite sync** into the set's normal composite video input on the rear
 
 ### 4. Connectors
 
-I fitted three **RCA sockets** for R, G and B in spare holes in the rear panel, and use the existing AV jacks for composite sync and audio.
+I fitted three **RCA sockets** for R, G and B in drilled holes in the rear panel, and use the existing AV jacks for composite sync and audio.
 
 If you'd rather fit a SCART socket, this is the equivalent wiring (pins 15/11/7 for R/G/B, grounds commoned, pin 20 to the sync input, pins 2 and 6 to the audio inputs):
 
